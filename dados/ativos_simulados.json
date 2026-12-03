@@ -1,0 +1,102 @@
+[
+  {
+    "ativo_id": "CFTV-01",
+    "tipo": "CFTV",
+    "localizacao": {
+      "concessao": "Corredor acadêmico",
+      "rodovia": "SIM-001",
+      "km": 12,
+      "sentido": "Norte",
+      "latitude": null,
+      "longitude": null
+    },
+    "fabricante": "Modelo fictício",
+    "modelo": "SIM-CFTV",
+    "instalacao": "2026-01-01",
+    "horas_funcionamento": 1000,
+    "criticidade": 2,
+    "justificativa": "Cobertura alternativa disponível",
+    "responsavel": "Equipe simulada de manutenção",
+    "origem": "simulado"
+  },
+  {
+    "ativo_id": "PMV-01",
+    "tipo": "PMV",
+    "localizacao": {
+      "concessao": "Corredor acadêmico",
+      "rodovia": "SIM-001",
+      "km": 20,
+      "sentido": "Norte",
+      "latitude": null,
+      "longitude": null
+    },
+    "fabricante": "Modelo fictício",
+    "modelo": "SIM-PMV",
+    "instalacao": "2026-01-01",
+    "horas_funcionamento": 1000,
+    "criticidade": 4,
+    "justificativa": "Orientação em acesso relevante; alternativa limitada",
+    "responsavel": "Equipe simulada de manutenção",
+    "origem": "simulado"
+  },
+  {
+    "ativo_id": "CBX-01",
+    "tipo": "CALLBOX",
+    "localizacao": {
+      "concessao": "Corredor acadêmico",
+      "rodovia": "SIM-001",
+      "km": 28,
+      "sentido": "Norte",
+      "latitude": null,
+      "longitude": null
+    },
+    "fabricante": "Modelo fictício",
+    "modelo": "SIM-CALLBOX",
+    "instalacao": "2026-01-01",
+    "horas_funcionamento": 1000,
+    "criticidade": 5,
+    "justificativa": "Comunicação de emergência sem alternativa próxima no cenário",
+    "responsavel": "Equipe simulada de manutenção",
+    "origem": "simulado"
+  },
+  {
+    "ativo_id": "CFTV-02",
+    "tipo": "CFTV",
+    "localizacao": {
+      "concessao": "Corredor acadêmico",
+      "rodovia": "SIM-001",
+      "km": 35,
+      "sentido": "Norte",
+      "latitude": null,
+      "longitude": null
+    },
+    "fabricante": "Modelo fictício",
+    "modelo": "SIM-CFTV",
+    "instalacao": "2026-01-01",
+    "horas_funcionamento": 1000,
+    "criticidade": 5,
+    "justificativa": "Observação de ponto crítico sem cobertura alternativa",
+    "responsavel": "Equipe simulada de manutenção",
+    "origem": "simulado"
+  },
+  {
+    "ativo_id": "SAT-01",
+    "tipo": "SAT",
+    "localizacao": {
+      "concessao": "Corredor acadêmico",
+      "rodovia": "SIM-001",
+      "km": 42,
+      "sentido": "Norte",
+      "latitude": null,
+      "longitude": null
+    },
+    "fabricante": "Modelo fictício",
+    "modelo": "SIM-SAT",
+    "instalacao": "2026-01-01",
+    "horas_funcionamento": 1000,
+    "criticidade": 3,
+    "justificativa": "Análise operacional com contingência viável",
+    "responsavel": "Equipe simulada de manutenção",
+    "origem": "simulado"
+  }
+]

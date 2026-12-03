@@ -1,0 +1,52 @@
+[
+  {
+    "ativo_id": "CFTV-02",
+    "dia": 0,
+    "data": "2026-11-29",
+    "H": 96,
+    "qualidade_apta": true,
+    "houve_manutencao": false,
+    "versao_regra": "1.0",
+    "origem": "simulado"
+  },
+  {
+    "ativo_id": "CFTV-02",
+    "dia": 1,
+    "data": "2026-11-30",
+    "H": 93,
+    "qualidade_apta": true,
+    "houve_manutencao": false,
+    "versao_regra": "1.0",
+    "origem": "simulado"
+  },
+  {
+    "ativo_id": "CFTV-02",
+    "dia": 2,
+    "data": "2026-12-01",
+    "H": 90,
+    "qualidade_apta": true,
+    "houve_manutencao": false,
+    "versao_regra": "1.0",
+    "origem": "simulado"
+  },
+  {
+    "ativo_id": "CFTV-02",
+    "dia": 3,
+    "data": "2026-12-02",
+    "H": 87,
+    "qualidade_apta": true,
+    "houve_manutencao": false,
+    "versao_regra": "1.0",
+    "origem": "simulado"
+  },
+  {
+    "ativo_id": "CFTV-02",
+    "dia": 4,
+    "data": "2026-12-03",
+    "H": 84,
+    "qualidade_apta": true,
+    "houve_manutencao": false,
+    "versao_regra": "1.0",
+    "origem": "simulado"
+  }
+]
